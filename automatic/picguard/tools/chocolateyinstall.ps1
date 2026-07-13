@@ -1,9 +1,9 @@
 ﻿
 $ErrorActionPreference = 'Stop'
-$url64         = 'https://github.com/picguard/picguard/releases/download/v5.7.0.479/picguard-5.7.0.479-windows-setup-x64.exe'
-$urlArm64      = 'https://github.com/picguard/picguard/releases/download/v5.7.0.479/picguard-5.7.0.479-windows-setup-arm64.exe'
-$checksum64    = 'e273008c71287d0bfe80de760773e4316139f13920603e4a200a0740ca7e17e5'
-$checksumArm64 = '0afcf74777fee9bc680fc15e1e585a8b8290451f06528be66f462fef34075d9f'
+$url64         = 'https://github.com/picguard/picguard/releases/download/v5.7.1.480/picguard-5.7.1.480-windows-setup-x64.exe'
+$urlArm64      = 'https://github.com/picguard/picguard/releases/download/v5.7.1.480/picguard-5.7.1.480-windows-setup-arm64.exe'
+$checksum64    = 'eac9342df8cfaccb1741adc25a4b43748eb9bcdedcd28174eeb99d99d2c34cc5'
+$checksumArm64 = 'd7dfadf8a31b7b755bb89230c51b214359dba49d27c8e9e1d7c5b6de959c4694'
 
 # OS/CPU
 $osIs64  = [Environment]::Is64BitOperatingSystem
