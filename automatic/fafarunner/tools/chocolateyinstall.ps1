@@ -1,9 +1,9 @@
 ﻿
 $ErrorActionPreference = 'Stop'
-$url64         = 'https://github.com/fafarunner/fafarunner/releases/download/v3.2.1.396/fafarunner-3.2.1.396-windows-setup-x64.exe'
-$urlArm64      = 'https://github.com/fafarunner/fafarunner/releases/download/v3.2.1.396/fafarunner-3.2.1.396-windows-setup-arm64.exe'
-$checksum64    = '77887e12543cc508240ea9b0b715b2359c708f162a244556c71f183aef4877de'
-$checksumArm64 = '6722988938d2f4af84b8aa5df4488c8634152458bc6c49b1f71ca9651759be75'
+$url64         = 'https://github.com/fafarunner/fafarunner/releases/download/v3.2.2.397/fafarunner-3.2.2.397-windows-setup-x64.exe'
+$urlArm64      = 'https://github.com/fafarunner/fafarunner/releases/download/v3.2.2.397/fafarunner-3.2.2.397-windows-setup-arm64.exe'
+$checksum64    = '8ad666bdf58aecf38bc75362ad088ceffdd7aeae92167446a304980a844c8107'
+$checksumArm64 = '138bb0731bf423c1b1bf66bee2251dde660dfa271ec109784832b3bd97ffd958'
 
 # OS/CPU
 $osIs64  = [Environment]::Is64BitOperatingSystem
