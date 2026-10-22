@@ -45,7 +45,7 @@ environment:
 
   # Chocolatey API key - to push updated packages
   api_key:
-    secure: ofu/xzMCay3JoIZLpZ6o9xnXWfkBUcqncrI/k6UIHM2v2Rpl0F2s/kFfGQuUAdE8 # https://ci.appveyor.com/tools/encrypt
+    secure: 3HL0ADelr9OmnVMdGQ5V6DPQ3poQ6CI+X19cnu6zXeM6f7eaiL0IATEgPPuHTHhk # https://ci.appveyor.com/tools/encrypt
 
   #Chocolatey version we want to use when checking for updates (usually latest).
   choco_version: '2.2.2'
